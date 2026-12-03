@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+tf-env/
+.venv/
+
+# Local AI Memory (private user data)
+memory.json
+mindmirror_memory.json
+cognitive_context.json
+cognitive_model.json
+evolution.json
+insights.json
+personal_report.json
+semantic_context.json
+thinking_profile.json
+thinking_profile_backup.json
+
+# Runtime data
+data/
+memory/
+
+# Logs
+*.log
+
+# OS
+.DS_Store

@@ -1,0 +1,10 @@
+Reflecta for Windows
+
+1. Extract the full installer ZIP.
+2. Run Install-Reflecta.cmd.
+3. Choose the installation location and keep the desktop shortcut option enabled to create a shortcut with the Reflecta icon.
+4. Setup places Qwen3 8B and Qwen2.5 7B in Ollama's shared model store and installs application dependencies offline.
+5. Start Reflecta from its desktop shortcut. Click New chat to choose Reflecta reflection or general Chatbot mode.
+
+Both models are available to Reflecta and other local Ollama projects. The app stores chat history and personal reflections on this device.
+GPU layer placement and CPU threads are selected automatically. Longer responses are allowed; the app uses a 12K context window to fit the model on available hardware.

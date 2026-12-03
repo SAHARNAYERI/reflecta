@@ -1,0 +1,5 @@
+streamlit>=1.40,<2
+requests>=2.32,<3
+chromadb>=0.5,<2
+sentence-transformers>=3,<6
+pydantic>=2,<3
