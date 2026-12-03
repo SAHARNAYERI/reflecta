@@ -64,15 +64,13 @@ flowchart LR
 
 The Streamlit interface talks to Ollama on the same computer by default. Chat history, profile data, and semantic-memory data are stored locally by the app. Reflecta uses the `all-MiniLM-L6-v2` Sentence Transformers checkpoint for semantic memory; if it is not already cached, its first use may need an internet connection to download that checkpoint. The two Ollama models are placed in Ollama's shared model store and can be used by other local Ollama projects.
 
-## Get Reflecta for Windows
+## Windows installer
 
-The complete offline installer is prepared as a **six-part, approximately 10.3 GB** package. It includes the Reflecta app source, a Python dependency wheelhouse, and about 9.9 GB of Ollama model data. GitHub Releases is the download destination for the installer parts and checksum manifest:
+Editable Windows setup scripts and the complete installer application source are included under `installer/`. The source repository does not include the multi-gigabyte model blobs or Python wheelhouse. To use Reflecta from this checkout, install Python and Ollama, then follow [Run from source](#run-from-source).
 
-**[Open Reflecta releases](https://github.com/SAHARNAYERI/reflecta/releases)**
+A separate offline bundle has been prepared locally. It is approximately **10.3 GB** and includes a Python dependency wheelhouse plus about 9.9 GB of Ollama model data. The bundle is split into six parts for release hosting; those binary parts have not yet been attached to this GitHub repository. Once published, download every numbered `.part` file and the SHA-256 manifest to one folder, join them with `Join-Reflecta-Installer.ps1`, extract the resulting ZIP, and run `Install-Reflecta.cmd`.
 
-Download every numbered `.part` file and the SHA-256 manifest into the same folder. Join the parts with `Join-Reflecta-Installer.ps1`, extract the resulting ZIP, and run `Install-Reflecta.cmd`. The installer creates an isolated Python environment, installs its bundled Python packages, places both models in Ollama's model store, and offers a desktop shortcut.
-
-Ollama is required. If it is not installed, setup may offer to install it through `winget`. The installer supports Python 3.10–3.13 and may use `winget` to install Python if it is missing. Leave extra disk space for the extracted installer, Python environment, and model cache.
+The installer creates an isolated Python environment, places both models in Ollama's shared model store, and offers a desktop shortcut. Ollama is required; setup may offer to install it through `winget` if missing. The installer supports Python 3.10–3.13 and may use `winget` to install Python if it is missing. Leave additional disk space for the extracted installer, Python environment, and model cache.
 
 ## Run from source
 
