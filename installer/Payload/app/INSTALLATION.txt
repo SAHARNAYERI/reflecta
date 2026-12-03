@@ -1,10 +1,19 @@
-Reflecta for Windows
+# Reflecta — Windows setup
 
-1. Extract the full installer ZIP.
-2. Run Install-Reflecta.cmd.
-3. Choose the installation location and keep the desktop shortcut option enabled to create a shortcut with the Reflecta icon.
-4. Setup places Qwen3 8B and Qwen2.5 7B in Ollama's shared model store and installs application dependencies offline.
-5. Start Reflecta from its desktop shortcut. Click New chat to choose Reflecta reflection or general Chatbot mode.
+Reflecta is ready to install from this package. This offline bundle includes the full application source, Python dependency wheelhouse, and two Ollama models.
 
-Both models are available to Reflecta and other local Ollama projects. The app stores chat history and personal reflections on this device.
-GPU layer placement and CPU threads are selected automatically. Longer responses are allowed; the app uses a 12K context window to fit the model on available hardware.
+## Install
+
+1. Extract the complete installer ZIP to a folder with at least 12 GB of free working space.
+2. Run `Install-Reflecta.cmd`.
+3. Choose an install location and whether to create a desktop shortcut.
+4. Allow setup to prepare Python dependencies and the bundled Qwen3 8B / Qwen2.5 7B models.
+5. Open Reflecta and start either a guided reflection or a general chat.
+
+The bundled models occupy about 9.9 GB. Ollama must be installed; if it is missing, setup may offer to install it with `winget`. Python 3.10–3.13 is supported. First use of the sentence-embedding model may download its checkpoint if it is not already cached.
+
+## Local data and intended use
+
+Chats, saved reflections, semantic memory, and profile data are stored on this device. Review or clear them before sharing a computer. Reflecta is an experimental reflection aid. Its output can be inaccurate and is not diagnosis, therapy, or professional advice.
+
+Created by Sahar Nayeri.
